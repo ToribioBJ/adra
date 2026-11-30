@@ -1,0 +1,25 @@
+name: adrans
+description: Prototipo Flutter de ADRANS basado en el diseño de untitled.pen.
+publish_to: "none"
+version: 1.0.0+1
+
+environment:
+  sdk: ">=3.3.0 <4.0.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+  file_picker: ^13.4.1
+  sqflite: ^2.4.6
+  sqflite_common_ffi_web: ^1.2.2
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  sqflite_common_ffi: ^2.4.7
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/
+    - design_reference/
